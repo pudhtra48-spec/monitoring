@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Monitoring HighValue Cikarang Barat DC",
+  "description": "A professional monitoring dashboard for High-Value shipments (Receive \u0026 Bagging) with automatic TO Number timestamps and compliance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
